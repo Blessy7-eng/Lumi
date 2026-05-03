@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AI Aesthetic Photobooth — Design System
+   All colors HSL. Themes are swapped via [data-theme] on <html>. */
+
+@layer base {
+  :root,
+  [data-theme="pink"] {
+    --background: 332 80% 97%;
+    --foreground: 332 40% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 332 40% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 332 40% 18%;
+
+    --primary: 327 67% 56%;          /* #D94496 power pink */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 340 100% 85%;    /* #FFB6C1 light pink */
+
+    --secondary: 332 80% 94%;        /* #FDE4F2 */
+    --secondary-foreground: 327 50% 28%;
+
+    --muted: 332 50% 95%;
+    --muted-foreground: 332 20% 45%;
+
+    --accent: 340 100% 85%;
+    --accent-foreground: 327 67% 28%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 332 50% 88%;
+    --input: 332 40% 92%;
+    --ring: 327 67% 56%;
+
+    --radius: 1.25rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(327 67% 56% / 0.9), hsl(340 100% 85% / 0.85));
+    --gradient-soft: linear-gradient(180deg, hsl(332 80% 97%), hsl(340 100% 92%));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(327 100% 75% / 0.5), transparent 60%);
+    --shadow-glow: 0 20px 60px -15px hsl(327 67% 56% / 0.45);
+    --shadow-soft: 0 8px 32px -8px hsl(327 50% 50% / 0.18);
+    --glass-bg: hsl(0 0% 100% / 0.55);
+    --glass-border: hsl(0 0% 100% / 0.6);
+  }
+
+  [data-theme="dark"] {
+    --background: 230 14% 13%;       /* #1E1F26 */
+    --foreground: 0 0% 98%;
+    --card: 230 14% 17%;
+    --card-foreground: 0 0% 98%;
+    --popover: 230 14% 17%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 327 80% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 340 100% 75%;
+    --secondary: 230 14% 22%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 230 14% 20%;
+    --muted-foreground: 230 10% 65%;
+    --accent: 327 60% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 230 14% 24%;
+    --input: 230 14% 24%;
+    --ring: 327 80% 65%;
+    --gradient-hero: linear-gradient(135deg, hsl(327 80% 55% / 0.8), hsl(260 60% 40% / 0.7));
+    --gradient-soft: linear-gradient(180deg, hsl(230 14% 13%), hsl(230 18% 9%));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(327 100% 60% / 0.35), transparent 60%);
+    --shadow-glow: 0 20px 60px -15px hsl(327 80% 55% / 0.5);
+    --shadow-soft: 0 8px 32px -8px hsl(0 0% 0% / 0.5);
+    --glass-bg: hsl(230 14% 17% / 0.6);
+    --glass-border: hsl(0 0% 100% / 0.08);
+  }
+
+  [data-theme="minimal"] {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 0 0% 8%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 0 0% 50%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 8%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 0 0% 92%;
+    --accent-foreground: 0 0% 8%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 92%;
+    --ring: 0 0% 8%;
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 8%), hsl(0 0% 30%));
+    --gradient-soft: linear-gradient(180deg, hsl(0 0% 100%), hsl(0 0% 96%));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(0 0% 0% / 0.06), transparent 60%);
+    --shadow-glow: 0 20px 60px -15px hsl(0 0% 0% / 0.2);
+    --shadow-soft: 0 8px 32px -8px hsl(0 0% 0% / 0.08);
+    --glass-bg: hsl(0 0% 100% / 0.7);
+    --glass-border: hsl(0 0% 0% / 0.06);
+  }
+
+  [data-theme="lofi"] {
+    --background: 260 25% 96%;
+    --foreground: 260 30% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 260 30% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 30% 18%;
+    --primary: 256 41% 49%;          /* #674AB3 */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 256 60% 75%;
+    --secondary: 260 30% 92%;
+    --secondary-foreground: 256 41% 30%;
+    --muted: 260 25% 93%;
+    --muted-foreground: 260 15% 45%;
+    --accent: 280 40% 80%;
+    --accent-foreground: 256 41% 30%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 260 25% 86%;
+    --input: 260 25% 90%;
+    --ring: 256 41% 49%;
+    --gradient-hero: linear-gradient(135deg, hsl(256 41% 49% / 0.9), hsl(280 40% 70% / 0.8));
+    --gradient-soft: linear-gradient(180deg, hsl(260 25% 96%), hsl(280 30% 92%));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(256 60% 65% / 0.4), transparent 60%);
+    --shadow-glow: 0 20px 60px -15px hsl(256 41% 49% / 0.4);
+    --shadow-soft: 0 8px 32px -8px hsl(256 30% 30% / 0.18);
+    --glass-bg: hsl(0 0% 100% / 0.55);
+    --glass-border: hsl(256 40% 60% / 0.2);
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Plus Jakarta Sans', 'SF Pro Display', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-image: var(--gradient-soft);
+    background-attachment: fixed;
+  }
+  h1, h2, h3 {
+    font-family: 'Fraunces', 'Plus Jakarta Sans', serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-soft);
+  }
+  .glass-strong {
+    background: var(--glass-bg);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-glow);
+  }
+  .text-gradient {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-soft { background: var(--gradient-soft); }
+  .bg-gradient-glow { background: var(--gradient-glow); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+}
